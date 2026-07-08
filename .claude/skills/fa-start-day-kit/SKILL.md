@@ -11,8 +11,8 @@ and useful in the first week, not generic HR boilerplate.
 
 ## Reference material
 
-Before writing the FAQ section, read **`airline-ops-handbook.md`** (bundled
-alongside this file). It's the source of truth for every factual claim this
+Before writing the FAQ section, read **`airline-ops-handbook.md`** at the
+root of this repository. It's the source of truth for every factual claim this
 skill makes about reserve rules, per diem timing, grooming standards, IOE,
 and jumpseat privileges. Never invent a policy detail that isn't grounded in
 that handbook — if the handbook only gives a typical range or says "confirm
